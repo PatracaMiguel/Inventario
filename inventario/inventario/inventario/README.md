@@ -13,7 +13,7 @@ API REST completa para gestionar el inventario de una tienda , construida con Sp
 ## Como ejecutar localmente 
 ´´´ bash 
 # 1. clonar repositorio
-git clone ?????
+git clone 
 
 # 2. entrar a la carpeta inventario
 cd inventario
